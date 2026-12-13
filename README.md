@@ -47,6 +47,8 @@ Motores alternativos, busca reversa, lookup de usernames e data discovery.
 👥 **Redes Sociais**
 OSINT de perfis, monitoramento aberto e análise pública de plataformas sociais.
 
+[UserSearch](https://usersearch.com/) reúne pesquisas de nomes de usuário, e-mails e telefones com fontes de dados premium em uma plataforma. Algumas pesquisas de nomes de usuário dispensam conta; o acesso completo exige uma conta e os dados premium são pagos.
+
 🛡️ **Ameaças & Inteligência Cibernética**
 Threat intelligence pública, IOC lookup, reputação e monitoramento.
 
